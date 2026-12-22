@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  background-image: linear-gradient(to right, rgba(120, 150, 170, 0.12) 1px, transparent 1px), linear-gradient(to bottom, rgba(120, 150, 170, 0.12) 1px, transparent 1px);
+  background-size: 100px 100px;
+  color: #fff;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+section,
+footer,
+nav {
+  background-color: #000 !important;
+  background-image: linear-gradient(to right, rgba(120, 150, 170, 0.12) 1px, transparent 1px), linear-gradient(to bottom, rgba(120, 150, 170, 0.12) 1px, transparent 1px) !important;
+  background-size: 100px 100px !important;
+  color: #fff;
+}
+
+*:not(section):not(nav)[class~="bg-[#bfeaf7]"] {
+  background-color: #bfeaf7 !important;
+}
+
+*:not(section):not(nav)[class~="bg-[#bfeaf7]"][class~="text-white"] {
+  color: #063b57 !important;
+}
+
+section [class*="bg-white"],
+section [class*="bg-[#f8"],
+section [class*="bg-[#f4"] {
+  background-color: #0a0a0a !important;
+}
+
+section [class*="text-gray-900"],
+section [class*="text-gray-800"],
+section [class*="text-gray-700"],
+section [class*="text-slate-950"],
+footer [class*="text-gray-900"],
+footer [class*="text-gray-800"] {
+  color: #fff !important;
+}
+
+section [class*="text-gray-600"],
+section [class*="text-gray-500"],
+footer [class*="text-gray-600"],
+footer [class*="text-gray-500"] {
+  color: #c7c7c7 !important;
+}
+
+section .project-tech-tag {
+  color: #fff !important;
+}
+
+section .project-tech-tag:hover {
+  color: #111827 !important;
+}
+
+section .internship-tech-tag {
+  color: #fff !important;
+}
+
+[data-aos="drop-bounce"] {
+  opacity: 0;
+}
+[data-aos="drop-bounce"].aos-animate {
+  animation: dropBounce 1.2s cubic-bezier(0.28, 0.84, 0.42, 1) forwards;
+}
+
+@keyframes dropBounce {
+  0% { transform: translateY(-300px); opacity: 0; }
+  50% { transform: translateY(0); opacity: 1; }
+  65% { transform: translateY(-40px); opacity: 1; }
+  80% { transform: translateY(0); opacity: 1; }
+  90% { transform: translateY(-15px); opacity: 1; }
+  100% { transform: translateY(0); opacity: 1; }
+}
